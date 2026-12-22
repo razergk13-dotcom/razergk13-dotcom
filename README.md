@@ -2,7 +2,7 @@
 
 ### 🛠️ Languages & Tools
 
-[![My Skills](https://skillicons.dev/icons?i=html,css,java,js,cpp,cs,c,python)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=html,css,java,js,cpp,cs,c,python,bat)](https://skillicons.dev)
 
 ### 📊 GitHub Stats
 
