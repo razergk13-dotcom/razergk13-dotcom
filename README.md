@@ -1,7 +1,5 @@
 # Hi, I'm RazerGK13-dotcom 👋
 
-💻 I love coding, building projects and exploring new technologies.
-
 ### 🛠️ Languages & Tools
 
 [![My Skills](https://skillicons.dev/icons?i=html,css,java,js,cpp,cs,c,python)](https://skillicons.dev)
